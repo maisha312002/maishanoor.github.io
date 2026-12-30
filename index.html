@@ -1,167 +1,320 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maisha_Noor_Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maisha Noor</title>
+<meta name="claude:search" content="Personal portfolio site of Maisha Noor, a computer science student in Dhaka who researches federated and explainable AI. A dark, 3D, scroll-driven page: a black box lit from inside opens into a brain, the brain splits into one slice per paper, and a field of 1,000 blocks lights up 30. Also has a 3D project carousel, awards and contact.">
+<meta name="description" content="Maisha Noor researches federated and explainable AI at the University of Asia Pacific, Dhaka. Papers, projects, experience and contact.">
+<meta property="og:title" content="Maisha Noor">
+<meta property="og:description" content="Federated and explainable AI research, projects and awards.">
+<meta property="og:image" content="https://maisha312002.github.io/maishanoor.github.io/image.jpg">
+<meta name="theme-color" content="#130913">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23130913'/%3E%3Cg stroke='%23FFE9DF' stroke-width='2.500'%3E%3Cpath d='M16 16V6M16 16l9 7M16 16l-9 7'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='5' fill='%23FF5D8F'/%3E%3C/svg%3E">
+<link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <h1>Maisha Noor</h1>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#awards-certificates">Awards & Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    
+<a class="skip" href="#main">Skip to content</a>
 
-        <div id="hero">
-            <img src="image.jpg">
-            <div>
-                <h2>Hi, I'm Maisha Noor</h2>
-                <p>Undergraduate CSE Student | Graphics Designer</p>
-                <div class="social-links">
-                    <a href="https://www.facebook.com/maishanoortushi01" target="_blank"><i class="fab fa-facebook"></i></a>
-                    <a href="https://www.linkedin.com/in/maisha-noor-98161127a/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/maisha312002" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/maisha_noor_775/" target="_blank"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.behance.net/maishanoor1" target="_blank"><i class="fab fa-behance"></i></a>
-                </div>
-                <a href="#projects" class="btn">View My Work</a>
-            </div>
-        </div>
-
-    
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hi I am Maisha Noor<br>I am a student of Department of Computer Science & Engineering, University of Asia Pacific.I am passionate about Coding, latest technology, Graphics designing etc. I am highly interested about Machine learning & Deep learning so I have joined a Data Science Bootcamp for that. Currently I am Treasurer at Research & Publication Unit,CSE,UAP.</p>
-    </section>
-    <section id="education">
-        <h2>Education</h2>
-        <div class="education-container">
-            <div class="education-item">
-                <h3>Bachelor of Science in Computer Science & Engineering</h3>
-                <p>University of Asia Pacific, Year of Graduation: Ongoing</p>
-                <p>CGPA: Will be updated after graduation</p>
-            </div>
-            <div class="education-item">
-                <h3>Higher Secondary Certificate (HSC)</h3>
-                <p>Holy Cross College, Year: 2020</p>
-                <p>GPA: 5.00 / 5.00</p>
-            </div>
-            <div class="education-item">
-                <h3>Secondary School Certificate (SSC)</h3>
-                <p>Bottomley Home Girls' High School, Year: 2018</p>
-                <p>GPA: 5.00 / 5.00</p>
-            </div>
-        </div>
-    </section>
-    
-    
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="project-list">
-            <div class="project">
-                <h3>Project 1 : Java Project</h3>
-                <p>I created a Course Management System as a Java project in my 2-1 semester using <b>JavaFX and Scene Builder</b>. This system allows users to efficiently manage courses, students, and instructors through an interactive graphical interface.<br>
-
-                    The project features functionalities such as adding, updating, and deleting courses, as well as managing student enrollments and instructor assignments.</p>
-            </div>
-            <div class="project">
-                <h3>Project 2: SQL Project</h3>
-                <p>In my 2-2 semester, I developed the July Uprising Management System using <b>Microsoft SQL Server</b>, a database-driven application designed to efficiently organize and manage information related to large-scale protests and social movements.<br> The system tracks key aspects such as participants, organizations, media coverage, locations, medical facilities, injuries, arrests, and social media activity.</p>
-            </div>
-
-
-        <div class="project">
-            <h3>Project 3: Python Project</h3>
-            <p>Currently working on this.</p>
-        </div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="top">
+  <nav aria-label="Main">
+    <a class="brand" href="#home">Maisha Noor</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
     </div>
-    </section>
-    
-    <section id="skills">
-        <h2>Skills</h2>
+  </nav>
+</header>
 
-        
-        <div class="skills-container">
-            <div class="skill-category">
-                <h3>Programming Languages</h3>
-                <p>Python, Java, C, C++</p>
-            </div>
-            <div class="skill-category">
-                <h3>Web Development</h3>
-                <p>HTML, CSS, Django</p>
-            </div>
-            <div class="skill-category">
-                <h3>Databases</h3>
-                <p>MySQL,Microsoft SQL Server</p>
-            </div>
-            <div class="skill-category">
-                <h3>Tools & Technologies</h3>
-                <p>Git, VS Code, Linux, Canva, Adobe Illustrator,Adobe Photoshop,Figma</p>
-            </div>
-        </div>
-    </section>
-    <section id="awards-certificates">
-        <h2>Awards & Certifications</h2>
-        <div class="awards-container">
-            <div class="award-item">
-                <h3>Vc & Dean Awards</h3>
-                <p>I have got 3 Vc Awards & 1 Dean Award from University of Asia Pacific for my academic result.</p>
-            </div>
-            <div class="award-item">
-                <h3>Participated in “3Zero for Global Peace: Voice from Asian Gen-Z” competition</h3>
-                <p>2024</p>
-            </div>
+<main id="main">
 
-            <div class="award-item">
-                <h3>2nd Prize in BHGHS Science Fair</h3>
-                <p>Project name: Science in Garments Security</p>
-            </div>
+<!-- ========== HOME ========== -->
+<section id="home" class="hero" data-scene="box">
+  <div class="wrap">
+    <h1><span>Maisha</span> <span>Noor</span></h1>
+    <p class="lead">I research AI that can explain its decisions, and that learns from private data without collecting it.</p>
+    <p class="actions">
+      <a class="btn" href="#about">Open the black box</a>
+      <a class="btn line" href="Maisha_Noor_CV.pdf" target="_blank" rel="noopener">Read my CV</a>
+    </p>
+  </div>
+</section>
 
-            <div class="award-item">
-                <h3>1st Prize in BHGHS Science Fair</h3>
-                <p>Project name: WWS in Electro & Water Purification</p>
-            </div>
+<!-- ========== ABOUT ========== -->
+<section id="about" class="about" data-scene="open">
+  <div class="wrap">
+    <div class="photo tilt"><img src="image.jpg" width="591" height="651" alt="Maisha Noor, smiling, in a black dress with gold embroidery"></div>
+    <div>
+      <h2>Noor means light</h2>
+      <p class="lead">Many AI models are black boxes: they give an answer but not a reason. I work on letting light in.</p>
+      <p>I study Computer Science and Engineering at the University of Asia Pacific in Dhaka, where I am President of the Research and Publication Unit. My interests are explainable AI, federated learning, medical imaging and fairness.</p>
+    </div>
+  </div>
+</section>
 
-            <div class="award-item">
-                <h3>Member of Bangladesh Girls' Guide</h3>
-               
-            </div>
-            <div class="award-item">
-                <h3>Completed Professional Graphics Designing Course from Creative IT Institute.</h3>
-               
-            </div>
-        </div>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email me: noormaisha158@gmail.com<br>Mobile: 01613524556</p>
-            
-            <form action="#" method="post" class="contact-form">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-        </section>
-    
-    <footer>
-        <p>&copy; 2025 Maisha Noor. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
+<!-- ========== RESEARCH ========== -->
+<section id="research" data-scene="slices"><div class="wrap"><div class="col">
+  <div class="head">
+    <h2>Research</h2>
+    <p>Eight papers on federated learning, explainable AI, medical imaging and activity recognition. Each paper is one slice of the brain.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter papers by status">
+    <button type="button" data-f="all" aria-pressed="true">All 8</button>
+    <button type="button" data-f="conf" aria-pressed="false">Conference 2</button>
+    <button type="button" data-f="review" aria-pressed="false">Under review 3</button>
+    <button type="button" data-f="progress" aria-pressed="false">In progress 3</button>
+  </div>
 
+  <ol class="papers" id="papers">
+    <li data-s="conf" id="paper-nurse">
+      <p class="status">Conference</p>
+      <div><h3>Self-Supervised LIMU-BERT and Pseudo-Labeling for Hour-Level Nurse-Care Activity Recognition: An Evaluation Against Random-Score and Temporal Baselines</h3>
+      <p><strong>Maisha Noor</strong>, Md. Sajjad Ullah, Aurora Polo Rodríguez, Javier Medina Quero, Nazmun Nahid</p>
+      <p class="venue">9th International Conference on Activity and Behavior Computing, Sydney, Australia</p></div>
+    </li>
+    <li data-s="conf" id="paper-ids">
+      <p class="status">Conference</p>
+      <div><h3>FedXAI-IDS: An Explainable Federated Intrusion Detection Framework for IoT Networks</h3>
+      <p>Abu Bakar Siddique Mahi, Hadiur Rahman Nabil, Sanjida Siddiqa Mahima, <strong>Maisha Noor</strong>, Md. Rajibul Islam, Muhammad Aminur Rahaman, Danastan Tasaouf Mridula</p>
+      <p class="venue">ML4CS 2026, 8th International Conference on Machine Learning for Cyber Security, Nadi, Fiji</p></div>
+    </li>
+    <li data-s="review" id="paper-mind">
+      <p class="status">Under review</p>
+      <div><h3>FedX-Mind: An Explainable and Communication-Efficient Federated Learning Framework with Top-K Gradient Compression for Mental Health Prediction</h3>
+      <p>Abu Bakar Siddique Mahi, <strong>Maisha Noor</strong>, Md Akhtaruzzaman Adnan, Muhammad Aminur Rahaman, Md. Rajibul Islam</p>
+      <p class="venue">Wiley</p></div>
+    </li>
+    <li data-s="review" id="paper-stroke">
+      <p class="status">Under review</p>
+      <div><h3>StrokeXNet: An Explainable Attention-Driven Lightweight Model for Brain Stroke Detection</h3>
+      <p>Abu Bakar Siddique Mahi, Md Sharfuddin Khan Sourav, <strong>Maisha Noor</strong>, Sanjida Siddiqa Mahima, Danastan Tasaouf Mridula, Md. Rajibul Islam, Muhammad Aminur Rahaman, Tanzir Mehedi Shawon</p>
+      <p class="venue">Springer Nature</p></div>
+    </li>
+    <li data-s="review" id="paper-ct">
+      <p class="status">Under review</p>
+      <div><h3>Explainable Federated Learning for Brain Stroke Classification Using CT Images</h3>
+      <p>Abu Bakar Siddique Mahi, Hadiur Rahman Nabil, Sanjida Siddiqa Mahima, <strong>Maisha Noor</strong>, Md. Rajibul Islam, Muhammad Aminur Rahaman, Danastan Tasaouf Mridula</p>
+      <p class="venue">Springer Nature</p></div>
+    </li>
+    <li data-s="progress" id="paper-bangla">
+      <p class="status">In progress</p>
+      <div><h3>Beyond Readability: Communication and Memory-Efficient Federated Fine-Tuning for Banglish-to-Bengali Script Conversion</h3>
+      <p><strong>Maisha Noor</strong>, Shuhurat Fariha, Maisha Sameha, Jayonto Dutta Plabon, Dr. Shah Murtaza Rashid Al Masud</p>
+      <p class="venue">ABC2027</p></div>
+    </li>
+    <li data-s="progress" id="paper-tumor">
+      <p class="status">In progress</p>
+      <div><h3>A Hybrid Knowledge Distillation Framework for Efficient and Interpretable Brain Tumor Classification on Edge Devices</h3>
+      <p>Tasnim Jahin Mowla, Md. Ahasan Habib Nahid, Basirul Hasin, <strong>Maisha Noor</strong>, Aloke Kumar Saha, M.F. Mridha</p></div>
+    </li>
+    <li data-s="progress" id="paper-phish">
+      <p class="status">In progress</p>
+      <div><h3>PhishXFed: A Communication-Efficient and Explainable Federated Learning Framework for Phishing URL Detection Using Top-k Gradient Compression</h3>
+      <p>Abu Bakar Siddique Mahi, <strong>Maisha Noor</strong>, Md. Hasnat Hossain</p></div>
+    </li>
+  </ol>
+  <p class="after"><a href="https://orcid.org/0009-0002-1185-9251">My ORCID record</a></p>
+</div></div></section>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects" data-scene="far">
+  <div class="wrap head">
+    <h2>Projects</h2>
+    <p>Software I have built at university, with the code on GitHub.</p>
+    <div class="arrows"><button type="button" id="prev" aria-label="Previous project">‹</button><button type="button" id="next" aria-label="Next project">›</button></div>
+  </div>
+  <div class="projects" id="rail" tabindex="0" role="group" aria-label="Projects, scroll sideways">
+
+    <article class="project nexus">
+      <svg class="art" viewBox="0 0 480 320" aria-hidden="true">
+        <g class="pdfs" fill="#FFE9DF">
+          <path d="M24 40h44l16 16v56H24z"/><path d="M100 40h44l16 16v56h-60z"/><path class="hit" d="M176 40h44l16 16v56h-60z"/><path d="M252 40h44l16 16v56h-60z"/><path d="M328 40h44l16 16v56h-60z"/>
+        </g>
+        <g stroke="#130913" stroke-width="3" stroke-linecap="round"><path d="M36 72h30M36 84h36M36 96h24M112 72h30M112 84h36M112 96h24M188 72h30M188 84h36M188 96h24M264 72h30M264 84h36M264 96h24M340 72h30M340 84h36M340 96h24"/></g>
+        <path class="trace" d="M206 116v44q0 14 14 14h54q14 0 14 14v24" fill="none" stroke="#FF5D8F" stroke-width="4" stroke-linecap="round"/>
+        <g class="ask"><path d="M24 150h150a12 12 0 0 1 12 12v28a12 12 0 0 1-12 12H44l-20 16z" fill="#FF5D8F"/><text x="40" y="182" fill="#130913" font-size="17" font-weight="600">Exam schedule?</text></g>
+        <g class="reply"><path d="M176 216h268a12 12 0 0 1 12 12v66l-20-14H176a12 12 0 0 1-12-12v-40a12 12 0 0 1 12-12z" fill="#FFE9DF"/><path d="M184 238h236M184 256h180" stroke="#6C8CFF" stroke-width="6" stroke-linecap="round"/></g>
+      </svg>
+      <div class="body">
+        <h3>UAP Nexus AI</h3>
+        <p>A chatbot that answers students' questions from five official university PDFs. It finds the right passages first, then writes the answer from them.</p>
+        <p>On 60 test questions, retrieval accuracy was 0.78 and semantic similarity 0.84. Built in a team of three; I worked on preprocessing, retrieval, answer generation and the frontend.</p>
+        <p class="tools">Flan-T5, FAISS, Sentence Transformers, LangChain, Flask</p>
+        <a href="https://github.com/maisha312002/UAP_Nexus_AI">Nexus AI on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project vax">
+      <svg class="art" viewBox="0 0 400 200" aria-hidden="true">
+        <rect x="90" y="34" width="180" height="140" rx="10" fill="#FFE9DF"/><path d="M90 66V44a10 10 0 0 1 10-10h160a10 10 0 0 1 10 10v22z" fill="#FF5D8F"/>
+        <path d="M126 24v20M234 24v20" stroke="#6C8CFF" stroke-width="6" stroke-linecap="round"/>
+        <g fill="#3B2442" opacity=".22"><circle cx="118" cy="90" r="9"/><circle cx="149" cy="90" r="9"/><circle cx="180" cy="90" r="9"/><circle cx="211" cy="90" r="9"/><circle cx="242" cy="90" r="9"/><circle cx="118" cy="120" r="9"/><circle cx="149" cy="120" r="9"/><circle cx="211" cy="120" r="9"/><circle cx="242" cy="120" r="9"/><circle cx="118" cy="150" r="9"/><circle cx="149" cy="150" r="9"/><circle cx="180" cy="150" r="9"/></g>
+        <circle cx="180" cy="120" r="14" fill="#6C8CFF"/><path class="tick" d="m173 120 5 6 9-11" fill="none" stroke="#FFE9DF" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="bell"><path d="M312 60a22 22 0 0 1 22 22v18l8 12h-60l8-12V82a22 22 0 0 1 22-22z" fill="#FF5D8F"/><path d="M304 118a8 8 0 0 0 16 0z" fill="#FFE9DF"/></g>
+      </svg>
+      <div class="body">
+        <h3>VaxMate</h3>
+        <p>A web app that keeps a family's vaccination schedule and emails a reminder before each dose.</p>
+        <p class="tools">Django, SQLite, JavaScript, Bootstrap, Tailwind CSS, Selenium</p>
+        <a href="https://github.com/Ekrachowdhuryrisha/VaxMate">VaxMate on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project bachelor">
+      <svg class="art" viewBox="0 0 400 200" aria-hidden="true">
+        <path d="M60 176V92l80-52 80 52v84z" fill="#FFE9DF"/><path d="m44 100 96-64 96 64" fill="none" stroke="#6C8CFF" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+        <g class="lights" fill="#130913"><rect x="84" y="104" width="30" height="28"/><rect x="166" y="104" width="30" height="28"/></g><path d="M124 176v-44h32v44z" fill="#3B2442"/><circle cx="149" cy="156" r="2.500" fill="#FFE9DF"/>
+        <path d="M270 134h92a46 42 0 0 1-92 0z" fill="#6C8CFF"/><path d="M278 134a38 26 0 0 1 76 0z" fill="#FFE9DF"/>
+        <path class="steam"  d="M300 92c-8-10 8-16 0-28M318 88c-8-10 8-16 0-28M336 92c-8-10 8-16 0-28" fill="none" stroke="#FFE9DF" stroke-width="4" stroke-linecap="round"/>
+        <path d="M20 178h360" stroke="#FFE9DF" stroke-width="4"/>
+      </svg>
+      <div class="body">
+        <h3>Bachelor Point</h3>
+        <p>A platform where bachelors find affordable rooms and order food, with OTP sign-up, booking management and an AI chatbot.</p>
+        <p class="tools">Django, SQLite, JavaScript, Botpress, GPT-4</p>
+        <a href="https://github.com/maisha312002/BachelorPoint">Bachelor Point on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project july">
+      <svg class="art" viewBox="0 0 400 200" aria-hidden="true">
+        <path class="rel" d="M130 68h60v36h80M130 150h60v-46M270 50h-40v54" fill="none" stroke="#FF5D8F" stroke-width="3"/>
+        <g font-size="14" font-weight="600"><g><rect x="24" y="34" width="110" height="60" fill="#FFE9DF"/><rect x="24" y="34" width="110" height="24" fill="#6C8CFF"/><text x="33" y="51" fill="#FFE9DF">Events</text></g><g><rect x="24" y="120" width="110" height="60" fill="#FFE9DF"/><rect x="24" y="120" width="110" height="24" fill="#6C8CFF"/><text x="33" y="137" fill="#FFE9DF">Participants</text></g><g><rect x="266" y="20" width="110" height="52" fill="#FFE9DF"/><rect x="266" y="20" width="110" height="24" fill="#6C8CFF"/><text x="275" y="37" fill="#FFE9DF">Media</text></g><g><rect x="266" y="92" width="110" height="88" fill="#FFE9DF"/><rect x="266" y="92" width="110" height="24" fill="#6C8CFF"/><text x="275" y="109" fill="#FFE9DF">Facilities</text></g></g>
+        <path d="M34 70h60M34 82h40M34 156h70M34 168h46M276 58h60M276 130h70M276 146h50M276 162h62" stroke="#130913" stroke-width="3" opacity=".35"/>
+      </svg>
+      <div class="body">
+        <h3>July Uprising Management System</h3>
+        <p>A relational database of protest events, participants, organizations, injuries, arrests, media records and medical facilities.</p>
+        <p class="tools">Microsoft SQL Server, ER design, joins, subqueries, views</p>
+        <a href="https://github.com/maisha312002/Database-Project--July-Uprising-System">July Uprising on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project course">
+      <svg class="art" viewBox="0 0 400 200" aria-hidden="true">
+        <rect x="50" y="24" width="300" height="156" rx="10" fill="#FFE9DF"/><path d="M50 52V34a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v18z" fill="#3B2442"/>
+        <g fill="#FFE9DF"><circle cx="66" cy="38" r="4"/><circle cx="80" cy="38" r="4"/><circle cx="94" cy="38" r="4"/></g>
+        <g font-size="14" font-weight="600" text-anchor="middle"><rect class="tab" x="64" y="64" width="84" height="28" rx="4" fill="#FF5D8F"/><g fill="#130913"><text x="106" y="83">Admin</text><text x="200" y="83">Instructor</text><text x="294" y="83">Student</text></g></g>
+        <path d="M70 114h260M70 134h210M70 154h240" stroke="#3B2442" stroke-width="7" stroke-linecap="round" opacity=".3"/>
+      </svg>
+      <div class="body">
+        <h3>Course Management System</h3>
+        <p>A desktop app for managing courses and enrolments, with separate screens for administrators, instructors and students.</p>
+        <p class="tools">Java, JavaFX, Scene Builder, CSS</p>
+        <a href="https://github.com/maisha312002/Javafx--Course-Management-System">Course system on GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section id="experience" class="dojo" data-scene="field">
+  <div class="wrap">
+    <div>
+      <h2>Chosen as one of 30 from about 1,000 applicants</h2>
+      <h3>AI Engineer Trainee, Nippon AI Dojo 2026</h3>
+      <p>June to September 2026. Run by CHOWA GIKEN Corporation and AI SAMURAI JAPAN, supported by Japan's Ministry of Economy, Trade and Industry (METI).</p>
+      <p>After a written exam and an interview, I trained with industry mentors on real-world data. My team's project, Wood Powder Volume Estimation, won the Best Group Award (Project 1) at the final presentation.</p>
+      <p><a href="https://www.facebook.com/UAPBDDhaka/posts/pfbid02D8C2xAfiadLFq1WHJcSgvVdbdvVkx5AGAKmPtJnGXmi2SUc6DDQWJ7FEVsPX8QnBl">Final event</a> <a href="https://drive.google.com/file/d/1VeAAGren613fZXi9ByJ9rnsWY_2EDHmi/view?usp=drive_link">Award certificate</a></p>
+      <p class="key">Each block is an applicant. The 30 that light up got in.</p>
+    </div>
+    </div>
+</section>
+
+<section class="two" data-scene="calm"><div class="wrap">
+  <div>
+    <h2>Leadership</h2>
+    <h3>President, Research and Publication Unit</h3>
+    <p>Department of CSE, University of Asia Pacific, since July 2026. I oversee research initiatives, project coordination and partnerships. <a href="https://drive.google.com/file/d/1cjCifCNR9alSSEjp836M63SSRHb6aqsm/view?usp=sharing">Certificate</a></p>
+    <h3>Organizer, Inter University Research Expo and Datathon 2026</h3>
+    <p>I led planning, logistics and segment design for an event on 4 October 2026 that brought together over 100 students. <a href="https://www.facebook.com/UAPBDDhaka/posts/pfbid02VGZM7qmNRMabNQ6FvZG3GPCRh151gfD5EVSiqKBPJorptBVPVzr4dvbApy8y1qCPl">Event post</a></p>
+    <h3>Also</h3>
+    <ul>
+      <li>Deputy Key Person, 3ZERO Club (environment and climate change)</li>
+      <li>Club Representative, NASA Space Apps Challenge, Bangladeshi Network</li>
+      <li>Member, Bangladesh Girls' Guide</li>
+      <li>Former President, BHGHS Science Club</li>
+    </ul>
+  </div>
+  <div id="education">
+    <h2>Education</h2>
+    <h3>B.Sc. in Computer Science and Engineering</h3>
+    <p>University of Asia Pacific, 2023 to 2026</p>
+    <p class="big">3.96 <small>of 4.00 CGPA, up to 7th semester</small></p>
+    <h3>Higher Secondary Certificate</h3>
+    <p>Holy Cross College, 2020. GPA 5.00 of 5.00.</p>
+    <h3>Secondary School Certificate</h3>
+    <p>Bottomley Home Girls' High School, 2018. GPA 5.00 of 5.00.</p>
+  </div></div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills" data-scene="calm">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl>
+      <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Keras, Scikit-learn, Hugging Face Transformers, federated learning, explainable AI, RAG</dd></div>
+      <div><dt>Programming</dt><dd>Python, Java, C, C++, JavaScript, SQL</dd></div>
+      <div><dt>Web and databases</dt><dd>Django, HTML, CSS, Bootstrap, Tailwind CSS, JavaFX, MySQL, Microsoft SQL Server, SQLite</dd></div>
+      <div><dt>Design</dt><dd>Figma, Adobe Illustrator, Adobe Photoshop, Canva. <a href="https://www.behance.net/maishanoor1">My Behance</a></dd></div>
+      <div><dt>Tools</dt><dd>Git, Linux, VS Code, Jupyter Notebook, Anaconda, Selenium, LaTeX</dd></div>
+      <div><dt>3D and circuits</dt><dd>Open3D, CloudCompare, Cadence Virtuoso</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ========== AWARDS ========== -->
+<section id="awards" data-scene="calm"><div class="wrap">
+  <div class="head">
+    <h2>Awards</h2>
+    <p>An honor award from the University of Asia Pacific in six semesters in a row. <a href="https://drive.google.com/file/d/1wO0qDdRzXZldGIA1RIDlGdn8smcNt1y6/view?usp=sharing">Vice Chancellor's certificates</a> <a href="https://drive.google.com/file/d/1QBdTG5EJ9cXmE1m0AEZZsv8euH2D8RS-/view?usp=sharing">Dean's certificate</a></p>
+  </div>
+  <ol class="terms">
+    <li><b>Fall 2022</b>Vice Chancellor's</li>
+    <li><b>Spring 2023</b>Vice Chancellor's</li>
+    <li class="dean"><b>Fall 2023</b>Dean's</li>
+    <li><b>Spring 2024</b>Vice Chancellor's</li>
+    <li><b>Fall 2024</b>Vice Chancellor's</li>
+    <li><b>Spring 2025</b>Vice Chancellor's</li>
+  </ol>
+  <ul class="others">
+    <li><b>Best Group, final presentation</b><span>Nippon AI Dojo 2026</span><a href="https://drive.google.com/file/d/1VeAAGren613fZXi9ByJ9rnsWY_2EDHmi/view?usp=drive_link" aria-label="Certificate, Nippon AI Dojo">Certificate</a></li>
+    <li><b>Best all-girls team</b><span>1st Intra University Research Expo 2025</span><a href="https://drive.google.com/file/d/1Ax1LppICl4xYPjceqyomyJiYRppTtArb/view?usp=sharing" aria-label="Certificate, Research Expo">Certificate</a></li>
+    <li><b>4th 3ZERO Leadership Challenge</b><span>Presented "3ZERO for Global Peace: Voice from Asian Gen Z"</span><a href="https://drive.google.com/file/d/1ofC52a9MlV6o3zalGTuW9IgcM0BGFfBn/view?usp=sharing" aria-label="Certificate, 3ZERO Leadership Challenge">Certificate</a></li>
+    <li><b>Professional Graphics Designing Course</b><span>Creative IT Institute</span><a href="https://drive.google.com/file/d/1s0cB2e65nMcGaoG_TwVw0t4PpCnKXQPb/view?usp=sharing" aria-label="Certificate, graphics course">Certificate</a></li>
+    <li><b>Collaborative Programming Contest</b><span>Participant, UAP Intra University, 2024</span><a href="https://drive.google.com/file/d/1fd2r_6f-pCSUr2ccPD8qDHZqH7Qkj99D/view?usp=sharing" aria-label="Certificate, programming contest">Certificate</a></li>
+    <li><b>1st prize, BHGHS Science Fair</b><span>WWS in Electro and Water Purification</span></li>
+    <li><b>2nd prize, BHGHS Science Fair</b><span>Science in Garments Security</span></li>
+  </ul>
+</div></section>
+</main>
+
+<!-- ========== CONTACT ========== -->
+<footer id="contact" data-scene="lit">
+  <div class="wrap">
+    <h2>Write to me about research, projects or an opening</h2>
+    <p class="mail"><a href="mailto:noormaisha158@gmail.com">noormaisha158@gmail.com</a> <button type="button" id="copy">Copy email</button></p>
+    <p><a href="tel:+8801613524556">+880 1613 524556</a></p>
+    <p class="social">
+      <a href="https://www.linkedin.com/in/maisha-noor-98161127a/">LinkedIn</a>
+      <a href="https://github.com/maisha312002">GitHub</a>
+      <a href="https://orcid.org/0009-0002-1185-9251">ORCID</a>
+      <a href="https://www.behance.net/maishanoor1">Behance</a>
+      <a href="https://www.facebook.com/maishanoortushi01">Facebook</a>
+      <a href="https://www.instagram.com/maisha_noor_775/">Instagram</a>
+    </p>
+    <p class="small">© 2026 Maisha Noor <button type="button" id="motion" aria-pressed="false">Pause motion</button></p>
+  </div>
+</footer>
+<script src="three.min.js"></script>
+<script src="scene.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
